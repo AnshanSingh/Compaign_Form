@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campaign</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    crossorigin="anonymous" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container-fluid compaign text-white">
+
+    <header class="d-flex justify-content-between align-items-center p-2">
+      <h2 class="ms-5">Comp<span>aign</span></h2>
+      <div class="icons">
+        <i class="fa-solid fa-address-card text-success" data-bs-toggle="modal" data-bs-target="#campaignModal"></i>
+        <i class="fa-solid fa-book text-success"></i>
+        <i class="fa-solid fa-trash text-danger"></i>
+      </div>
+    </header>
+
+
+    <div class="parent-container">
+      <div class="main-box text-dark d-flex align-items-center justify-content-around">
+        <h3 class="p-2 text-primary">ADVERTISEMENT</h3>
+        <h3>NESTO<span class="text-primary">CAST</span></h3>
+      </div>
+      <div class="line"></div>
+      <div class="table-data text-dark">
+        <table border="1" cellpadding="10" cellspacing="0" class="w-100">
+          <thead>
+            <tr>
+              <th>Checkbox</th>
+              <th>S.no</th>
+              <th>Compaign Name</th>
+              <th>Duration</th>
+              <th>Days</th>
+              <th>Start Date</th>
+              <th>End Date</th>
+              <th>Start Time</th>
+              <th>End Time</th>
+              <th>Compaign Image</th>
+            </tr>
+          </thead>
+          <tbody id="campaignTableBody">
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>1</td>
+              <td>Ansh</td>
+              <td>2</td>
+              <td>3</td>
+              <td>12/03/2025</td>
+              <td>14/03/2025</td>
+              <td>02</td>
+              <td>03</td>
+              <td>arpit.image</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>1</td>
+              <td>Ansh</td>
+              <td>2</td>
+              <td>3</td>
+              <td>12/03/2025</td>
+              <td>14/03/2025</td>
+              <td>02</td>
+              <td>03</td>
+              <td>arpit.image</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>1</td>
+              <td>Ansh</td>
+              <td>2</td>
+              <td>3</td>
+              <td>12/03/2025</td>
+              <td>14/03/2025</td>
+              <td>02</td>
+              <td>03</td>
+              <td>arpit.image</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>1</td>
+              <td>Ansh</td>
+              <td>2</td>
+              <td>3</td>
+              <td>12/03/2025</td>
+              <td>14/03/2025</td>
+              <td>02</td>
+              <td>03</td>
+              <td>arpit.image</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" /></td>
+              <td>1</td>
+              <td>Ansh</td>
+              <td>2</td>
+              <td>3</td>
+              <td>12/03/2025</td>
+              <td>14/03/2025</td>
+              <td>02</td>
+              <td>03</td>
+              <td>arpit.image</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade" id="campaignModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <!-- Header -->
+        <div class="modal-header">
+          <h5 class="modal-title">NEW CAMPAIGN</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+
+        <!-- Body -->
+        <div class="modal-body">
+          <div class="row">
+            <!-- Left Column -->
+            <!-- <div class="col-md-5">
+              <h6 class="text-primary">Select Service(s)</h6>
+              <div class="service-list">
+                <label><input type="checkbox" /> Haryanvi Beats</label>
+                <label><input type="checkbox" /> Mast Beats</label>
+                <label><input type="checkbox" /> Baba Bhakti</label>
+                <label><input type="checkbox" /> Garhwali</label>
+                <label><input type="checkbox" /> Bhojpuri</label>
+                <label><input type="checkbox" /> MAX Movies</label>
+              </div>
+            </div> -->
+            <div class="col-md-5 d-flex flex-column">
+              <h6 class="text-primary">Select Service(s)</h6>
+              <div class="service-list">
+                <label><input type="checkbox" /> Haryanvi Beats</label>
+                <label><input type="checkbox" /> Mast Beats</label>
+                <label><input type="checkbox" /> Baba Bhakti</label>
+                <label><input type="checkbox" /> Garhwali</label>
+                <label><input type="checkbox" /> Bhojpuri</label>
+                <label><input type="checkbox" /> MAX Movies</label>
+              </div>
+
+              <!-- Media Preview below service list -->
+              <div id="mediaPreview"
+                class="mt-2 flex-grow-1 border border-secondary p-2 d-flex flex-wrap gap-2 overflow-auto"
+                style="min-height:150px; border-radius:5px;">
+              </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="col-md-7">
+              <div class="form-section">
+                <div class="mb-2">
+                  <label>Campaign Name</label>
+                  <input type="text" id="campaignName" class="form-control" placeholder="Campaign Name" />
+                </div>
+                <div class="mb-2">
+                  <label>Campaign Type</label>
+                  <select id="campaignType" class="form-select">
+                    <option>Select Type</option>
+                    <option>Video</option>
+                    <option>Image</option>
+                  </select>
+                </div>
+                <div class="mb-2">
+                  <label>Start Date</label>
+                  <input type="date" id="startDate" class="form-control" required />
+                </div>
+
+                <div class="mb-2">
+                  <label>End Date</label>
+                  <input type="date" id="endDate" class="form-control" required />
+                </div>
+
+
+                <div class="row">
+                  <div class="col">
+                    <label>Start Time</label>
+                    <input type="time" id="startTime" class="form-control" value="" placeholder="05:00" />
+                  </div>
+                  <div class="col">
+                    <label>End Time</label>
+                    <input type="time" id="endTime" class="form-control" value="" placeholder="23:59" />
+                  </div>
+                </div>
+                <div class="mt-2">
+                  <label>Select Images / Video</label>
+
+
+                  <input type="file" id="mediaFiles" accept="image/*,video/*" multiple style="display:none" />
+
+
+                  <div id="mediaBox" class="border border-secondary p-3 text-center text-muted"
+                    style="cursor:pointer; min-height:80px; display:flex; align-items:center; justify-content:center; border-radius:5px;">
+                    Click here to add images/videos
+                  </div>
+
+
+                  <div id="mediaPreview" class="d-flex flex-wrap mt-2 gap-2"></div>
+                </div>
+
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer -->
+          <div class="modal-footer">
+            <button class="btn btn-secondary" data-bs-dismiss="modal">
+              Discard
+            </button>
+            <button class="btn btn-info text-white" id="addCampaignBtn">Next</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+   <script>
+    document.addEventListener('DOMContentLoaded', () => {
+  const mediaBox = document.getElementById('mediaBox');
+  const mediaFiles = document.getElementById('mediaFiles');
+  const mediaPreview = document.getElementById('mediaPreview');
+
+  mediaBox.addEventListener('click', () => {
+    mediaFiles.click();
+  });
+
+  mediaFiles.addEventListener('change', () => {
+    mediaPreview.innerHTML = '';
+
+    Array.from(mediaFiles.files).forEach((file, index) => {
+      const previewContainer = document.createElement('div');
+      previewContainer.style.position = 'relative';
+
+    
+      if (file.type.startsWith('image/')) {
+        const img = document.createElement('img');
+        img.src = URL.createObjectURL(file);
+        img.style.width = '300px';
+        img.style.height = '140px';
+        img.style.objectFit = 'cover';
+        img.style.borderRadius = '5px';
+        previewContainer.appendChild(img);
+      } else if (file.type.startsWith('video/')) {
+        const vid = document.createElement('video');
+        vid.src = URL.createObjectURL(file);
+        vid.style.width = '300px';
+        vid.style.height = '140px';
+        vid.controls = true;
+        previewContainer.appendChild(vid);
+      }
+
+      // Delete button
+      const deleteBtn = document.createElement('span');
+      deleteBtn.innerHTML = '&times;';
+      deleteBtn.style.position = 'absolute';
+      deleteBtn.style.top = '2px';
+      deleteBtn.style.right = '2px';
+      deleteBtn.style.background = 'red';
+      deleteBtn.style.color = 'white';
+      deleteBtn.style.padding = '2px 6px';
+      deleteBtn.style.cursor = 'pointer';
+      deleteBtn.style.borderRadius = '50%';
+      deleteBtn.addEventListener('click', () => {
+        const dt = new DataTransfer();
+        Array.from(mediaFiles.files)
+          .filter((f, i) => i !== index)
+          .forEach(f => dt.items.add(f));
+        mediaFiles.files = dt.files;
+        previewContainer.remove();
+      });
+
+      previewContainer.appendChild(deleteBtn);
+      mediaPreview.appendChild(previewContainer);
+    });
+  });
+
+  // Add Campaign
+  document.getElementById('addCampaignBtn').addEventListener('click', () => {
+    const campaignName = document.getElementById('campaignName').value.trim();
+    const campaignType = document.getElementById('campaignType').value;
+    const startDateStr = document.getElementById('startDate').value;
+    const endDateStr = document.getElementById('endDate').value;
+    const startTime = document.getElementById('startTime').value;
+    const endTime = document.getElementById('endTime').value;
+
+    // Mandatory check
+    if (!campaignName || !campaignType || !startDateStr || !endDateStr || !startTime || !endTime) {
+      alert('Please fill all mandatory fields!');
+      return;
+    }
+
+    // Date validation
+    if (new Date(startDateStr) > new Date(endDateStr)) {
+      alert('Start date cannot be after End date!');
+      return;
+    }
+
+    // Duration calculation
+    const diffTime = Math.abs(new Date(endDateStr) - new Date(startDateStr));
+    const days = Math.ceil(diffTime / (1000 * 60 * 60 * 24)) + 1;
+    const duration = days + ' day' + (days > 1 ? 's' : '');
+
+    // Media links
+    let mediaHTML = '';
+    if (mediaFiles.files.length) {
+      Array.from(mediaFiles.files).forEach(file => {
+        const fileURL = URL.createObjectURL(file);
+        if (file.type.startsWith('image/')) mediaHTML += `<a href="${fileURL}" target="_blank">Image</a> `;
+        else if (file.type.startsWith('video/')) mediaHTML += `<a href="${fileURL}" target="_blank">Video</a> `;
+      });
+    }
+
+    // Add row to table
+    const tbody = document.getElementById('campaignTableBody');
+    const newRow = document.createElement('tr');
+    newRow.innerHTML = `
+      <td><input type="checkbox" /></td>
+      <td>${tbody.children.length + 1}</td>
+      <td>${campaignName}</td>
+      <td>${duration}</td>
+      <td>${days}</td>
+      <td>${startDateStr}</td>
+      <td>${endDateStr}</td>
+      <td>${startTime}</td>
+      <td>${endTime}</td>
+      <td>${mediaHTML}</td>
+    `;
+    tbody.appendChild(newRow);
+
+    // Reset form and modal
+    const modalEl = document.getElementById('campaignModal');
+    const modalInstance = bootstrap.Modal.getInstance(modalEl);
+    modalInstance.hide();
+
+    modalEl.querySelectorAll('input, select').forEach(el => {
+      if (el.type === 'checkbox') el.checked = false;
+      else el.value = '';
+    });
+    mediaPreview.innerHTML = '';
+  });
+});
+
+   </script>
+
+</body>
+
+</html>
