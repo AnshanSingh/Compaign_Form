@@ -1,174 +1,127 @@
-.compaign {
-  background-color: #002b5c;
-}
-.icons i {
-  margin-right: 20px;
-  font-size: 22px;
-  cursor: pointer;
-}
-.parent-container {
-  height: 100vh;
-  margin: 20px 40px;
-  background-color: white;
-  border-radius: 10px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
-}
-.line {
-  height: 2px;
-  margin: 20px;
-  border-bottom: 1px solid grey;
-}
-.table-data {
-  margin: 20px;
-}
-th,
-td {
-  border: 2px solid black;
-  padding: 10px;
-}
-th {
-  background-color: #f2f2f2;
-  color: #008000;
-}
-/* Modal Styling */
-.modal-content {
-    max-height: 730px;
-  border-radius: 8px;
-  padding: 10px 20px;
-}
-.modal-header {
-  background: #002b5c;
-  color: white;
-  border-radius: 6px 6px 0 0;
-}
-.service-list {
-  max-height: 480px;
-  overflow-y: auto;
-  border: 1px solid #ddd;
-  padding: 8px;
-  border-radius: 5px;
-}
-.service-list label {
-  display: block;
-  margin-bottom: 6px;
-  font-size: 14px;
-  padding: 10px;
-  border-radius: 10px;
-  border: 1px solid gray;
-}
-.form-section {
-  border: 1px solid #ddd;
-  padding: 15px;
-  margin-top: 25px;
-  height: 480px;
-  border-radius: 5px;
-}
-.modal-footer button {
-  min-width: 100px;
-}
-.service-list label input{
-    gap: 10px;
+ .compaign {
+   background-color: #2f5c9a;
+   color: white;
+ }
+
+ .icons i {
+   margin-right: 20px;
+   font-size: 22px;
+   cursor: pointer;
+ }
+
+ .parent-container {
+   height: 100vh;
+   margin: 20px 40px;
+   background-color: white;
+   border-radius: 10px;
+   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+ }
+
+ .line {
+   height: 2px;
+   margin: 20px;
+   border-bottom: 1px solid grey;
+ }
+
+ .table-data {
+   margin: 20px;
+ }
+
+ th,
+ td {
+   border: 2px solid black;
+   padding: 10px;
+ }
+
+ th {
+   background-color: #2f5c9a;
+   color: white;
+ }
+ /* Campaign media column */
+/* td.media-cell {
+  max-width: 400px; 
+  width: 350px;  
+  white-space: normal; 
+  padding: 5px;
 }
 
-
-.modal-dialog {
-  max-width: 900px;   
-}
-#mediaPreview div {
-  position: relative;
-  margin: 5px;
-  display: inline-block;
-  text-align: center; 
-}
-
-#mediaPreview span {
-  position: static; 
-  display: inline-block;
-  margin-top: 2px;
-  background: red;
-  color: white;
-  border-radius: 5px;
-  cursor: pointer;
+td.media-cell .media-link {
+  display: inline-flex;
   padding: 2px 6px;
-  font-weight: bold;
-}
+  margin: 3px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  white-space: nowrap;
+} */
 
 
-@media (max-width: 991px) {
-  .parent-container {
-    margin: 10px 20px;
-  }
+ .modal-content {
+   max-height: 730px;
+   border-radius: 8px;
+   padding: 10px 20px;
+ }
 
-  .main-box {
-    flex-direction: column;
-    text-align: center;
-  }
+ .modal-header {
+   background: #2f5c9a;
+   color: white;
+   border-radius: 6px 6px 0 0;
+ }
 
-  .modal-dialog {
-    max-width: 90%;
-  }
+ .form-section {
+   border: 1px solid #ddd;
+   padding: 15px;
+   margin-top: 10px;
+   height: 480px;
+   border-radius: 5px;
+ }
 
-  .form-section {
-    margin-top: 10px;
-  }
+ #mediaPreview {
+   min-height: 490px;
+   max-height: 500px;
+   margin-top: 10px;
+   margin-top: 10px;
+   border-radius: 5px;
+   border: 1px solid #ccc;
+   padding: 5px;
+   overflow-y: auto;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 5px;
+ }
 
-  .col-md-5,
-  .col-md-7 {
-    flex: 1 1 100%;
-  }
+ #mediaPreview img,
+ #mediaPreview video {
+   max-width: 501px;
+   width: 250px;
+   height: 130px;
+   margin: 0 auto;
 
-  #mediaPreview {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-   .modal-content{
-    height: auto;
-  }
-}
+   object-fit: cover;
+   border-radius: 5px;
+ }
 
-/* Mobile */
-@media (max-width: 575px) {
-  .icons i {
-    font-size: 18px;
-    margin-right: 10px;
-  }
+ #mediaPreview span.delete-btn {
+   position: absolute;
+   top: 2px;
+   right: 2px;
+   background: red;
+   color: white;
+   border-radius: 50%;
+   padding: 2px 6px;
+   cursor: pointer;
+   font-weight: bold;
+ }
 
-  .parent-container {
-    margin: 5px 10px;
-  }
+ .media-link {
+   cursor: pointer;
+   color: #0d6efd;
+   text-decoration: underline;
+   margin-right: 5px;
+ }
 
-  th,
-  td {
-    font-size: 12px;
-    padding: 6px;
-  }
-
-  #mediaBox {
-    padding: 10px;
-    font-size: 14px;
-  }
-
-  .service-list label {
-    font-size: 12px;
-    padding: 4px;
-  }
-
-  #mediaPreview img,
-  #mediaPreview video {
-    width: 100%;
-    height: auto;
-    max-height: 140px;
-  }
-
-  .modal-footer button {
-    font-size: 12px;
-    padding: 5px 8px;
-  }
-  .modal-content{
-    height: auto;
-  }
-}
-
-
-
+ #carouselItems img,
+ #carouselItems video {
+   max-height: 500px;
+   object-fit: contain;
+ }
